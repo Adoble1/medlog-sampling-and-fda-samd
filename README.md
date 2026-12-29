@@ -65,6 +65,18 @@ A PCCP contains three components:
 - Risk management should continue to follow ISO 14971 principles; MedLog provides the event-level data needed to detect emerging hazards.
 - For generative or agentic systems, full artifact traces on a sampled basis help address transparency and failure-mode analysis.
 
+## Related Projects
+
+| Project | Description | Link |
+|---------|-------------|------|
+| **mims-harvard/MedLog** | Official reference implementation of the MedLog protocol (MIT). Schema, collector, OpenTelemetry support, and pilot code. | [GitHub](https://github.com/mims-harvard/MedLog) / [Docs](https://medlogprotocol.ai/) |
+| **sekacorn/AIAuditLog** | Vendor-neutral, privacy-aware, tamper-evident audit logs for general AI systems | [GitHub](https://github.com/sekacorn/AIAuditLog) |
+| **systima-ai/aiact-audit-log** | Structured audit logging aligned with EU AI Act Article 12 | [GitHub](https://github.com/systima-ai/aiact-audit-log) |
+| **adagora/auditline** | Local proxy with redaction and hash-chained logs for LLM APIs | [GitHub](https://github.com/adagora/auditline) |
+| **thehealthai/fda-risk-radar-mcp** | MCP server exposing FDA recalls, 510(k), and regulatory risk data | [GitHub](https://github.com/thehealthai/fda-risk-radar-mcp) |
+
+This repository is complementary to the official MedLog project: it focuses on operational sampling playbooks and mapping to FDA PCCP evidence requirements.
+
 ## Suggested Repository Structure
 
 ```
@@ -74,7 +86,8 @@ A PCCP contains three components:
 │   ├── sampling-strategies.md   # detailed sampling playbook
 │   └── fda-pccp-mapping.md       # mapping CAIRIL-style gates to PCCP sections
 ├── examples/
-│   └── medlog-record-example.json
+│   ├── medlog-record-example.json
+│   └── sampling_wrapper.py      # minimal risk-based sampling example
 └── LICENSE
 ```
 
